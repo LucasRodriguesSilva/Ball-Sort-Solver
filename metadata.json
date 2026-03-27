@@ -1,0 +1,5 @@
+{
+  "name": "Ball Sort Solver BR",
+  "description": "Solucionador inteligente para o jogo Ball Sort Puzzle. Inclui reconhecimento de imagem, visualização passo a passo e narração por voz.",
+  "requestFramePermissions": []
+}
